@@ -1,0 +1,17 @@
+D:\Sysfore .Net\Product.API\Product.Service\bin\Debug\net10.0\Product.Service.deps.json
+D:\Sysfore .Net\Product.API\Product.Service\bin\Debug\net10.0\Product.Service.dll
+D:\Sysfore .Net\Product.API\Product.Service\bin\Debug\net10.0\Product.Service.pdb
+D:\Sysfore .Net\Product.API\Product.Service\obj\Debug\net10.0\Product.Service.GeneratedMSBuildEditorConfig.editorconfig
+D:\Sysfore .Net\Product.API\Product.Service\obj\Debug\net10.0\Product.Service.AssemblyInfoInputs.cache
+D:\Sysfore .Net\Product.API\Product.Service\obj\Debug\net10.0\Product.Service.AssemblyInfo.cs
+D:\Sysfore .Net\Product.API\Product.Service\obj\Debug\net10.0\Product.Service.csproj.CoreCompileInputs.cache
+D:\Sysfore .Net\Product.API\Product.Service\obj\Debug\net10.0\Product.Service.dll
+D:\Sysfore .Net\Product.API\Product.Service\obj\Debug\net10.0\refint\Product.Service.dll
+D:\Sysfore .Net\Product.API\Product.Service\obj\Debug\net10.0\Product.Service.pdb
+D:\Sysfore .Net\Product.API\Product.Service\obj\Debug\net10.0\ref\Product.Service.dll
+D:\Sysfore .Net\Product.API\Product.Service\obj\Debug\net10.0\Product.Service.csproj.AssemblyReference.cache
+D:\Sysfore .Net\Product.API\Product.Service\bin\Debug\net10.0\Product.Common.dll
+D:\Sysfore .Net\Product.API\Product.Service\bin\Debug\net10.0\Product.Store.dll
+D:\Sysfore .Net\Product.API\Product.Service\bin\Debug\net10.0\Product.Common.pdb
+D:\Sysfore .Net\Product.API\Product.Service\bin\Debug\net10.0\Product.Store.pdb
+D:\Sysfore .Net\Product.API\Product.Service\obj\Debug\net10.0\Product..8BDC2B34.Up2Date
